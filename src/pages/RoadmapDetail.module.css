@@ -1,0 +1,133 @@
+.backLink {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    color: var(--text-secondary);
+    margin-bottom: var(--spacing-lg);
+    transition: color 0.2s;
+}
+
+.backLink:hover {
+    color: var(--text-primary);
+}
+
+.header {
+    margin-bottom: 4rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 2rem;
+}
+
+.title {
+    font-size: 2.5rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+.description {
+    color: var(--text-secondary);
+    font-size: 1.125rem;
+    max-width: 800px;
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    position: relative;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 19px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--border-color);
+    z-index: -1;
+}
+
+.levelSection {
+    position: relative;
+}
+
+.levelHeader {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.levelBadge {
+    background: var(--primary);
+    color: white;
+    padding: 4px 12px;
+    border-radius: var(--radius-full);
+    font-weight: 600;
+    font-size: 0.875rem;
+    z-index: 1;
+}
+
+.levelTitle {
+    font-size: 1.5rem;
+    color: var(--text-primary);
+}
+
+.topicsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+    padding-left: 3.5rem;
+}
+
+.topicCard {
+    background: var(--bg-glass);
+    border: 1px solid var(--border-color);
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    transition: all 0.2s;
+}
+
+.topicCard:hover {
+    border-color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.topicHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: var(--spacing-md);
+}
+
+.topicTitle {
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.statusIcon {
+    color: var(--text-secondary);
+    opacity: 0.5;
+}
+
+.resources {
+    display: flex;
+    gap: var(--spacing-xs);
+}
+
+.resourceBtn {
+    background: rgba(255, 255, 255, 0.05);
+    border: none;
+    color: var(--text-secondary);
+    width: 28px;
+    height: 28px;
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.resourceBtn:hover {
+    background: var(--primary);
+    color: white;
+}
